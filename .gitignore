@@ -1,0 +1,6 @@
+*.json
+*.bak
+*.zip
+*.pem
+.env*
+node_modules/
